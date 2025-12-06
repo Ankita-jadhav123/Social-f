@@ -1,0 +1,161 @@
+.messages-page {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 0.9rem;
+}
+
+.conversation-list {
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 12px;
+  padding: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border: 1px solid #e5e7eb;
+}
+
+.conversation-list h3 {
+  margin: 0 0 0.2rem;
+}
+
+.conversation {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  color: inherit;
+  border-radius: 10px;
+  padding: 0.6rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.conversation.active {
+  border-color: #2563eb;
+  background: #eef2ff;
+}
+
+.convo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.preview {
+  margin: 0.2rem 0 0;
+  color: #4b5563;
+}
+
+.chat-window {
+  background: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+}
+
+.chat-header {
+  padding: 0.8rem 0.95rem;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header h3 {
+  margin: 0;
+}
+
+.participants {
+  margin: 0.12rem 0 0;
+  color: #6b7280;
+}
+
+.badge {
+  background: #eef2ff;
+  color: #1d4ed8;
+  padding: 0.32rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  background: #f9fafb;
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+
+.bubble.owner {
+  align-self: flex-end;
+  background: #e0f2fe;
+  border-color: #cbd5e1;
+}
+
+.bubble .from {
+  margin: 0;
+  font-weight: 700;
+}
+
+.bubble .text {
+  margin: 0.22rem 0 0.32rem;
+}
+
+.bubble .time {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.chat-input {
+  padding: 0.7rem;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  gap: 0.45rem;
+}
+
+.chat-input input {
+  flex: 1;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 0.6rem 0.7rem;
+}
+
+.chat-input button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 0.95rem;
+  border-radius: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .messages-page {
+    grid-template-columns: 1fr;
+  }
+
+  .conversation-list {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .conversation {
+    min-width: 200px;
+  }
+}
+

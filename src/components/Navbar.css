@@ -1,0 +1,160 @@
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.1rem;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-sizing: border-box;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-logo {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #2563eb;
+  letter-spacing: 0.3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.nav-link {
+  padding: 0.4rem 0.65rem;
+  border-radius: 8px;
+  color: #1f2937;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+  background: #eef2ff;
+  color: #2563eb;
+}
+
+.nav-link.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  position: relative;
+}
+
+.nav-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-search input {
+  padding: 0.4rem 0.65rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  min-width: 180px;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.nav-search input:focus {
+  outline: 2px solid #bfdbfe;
+}
+
+.nav-search button {
+  background: #2563eb;
+  border: none;
+  color: #ffffff;
+  padding: 0.4rem 0.65rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-results {
+  position: absolute;
+  top: 105%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  padding: 0.35rem;
+}
+
+.search-result {
+  display: block;
+  padding: 0.45rem 0.6rem;
+  color: #111827;
+  border-radius: 8px;
+}
+
+.search-result:hover {
+  background: #f3f4f6;
+}
+
+.logout-btn {
+  border: 1px solid #d1d5db;
+  color: #111827;
+  background: #ffffff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.logout-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .nav-left {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-search input {
+    min-width: 140px;
+  }
+
+  .nav-links {
+    gap: 0.35rem;
+  }
+}
+

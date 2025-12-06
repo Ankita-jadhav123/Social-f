@@ -1,0 +1,283 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.home-banner {
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.banner-text h1 {
+  margin: 0.15rem 0;
+  font-size: 1.55rem;
+}
+
+.banner-desc {
+  margin: 0;
+  color: #4b5563;
+}
+
+.banner-pill {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #2563eb;
+  font-weight: 700;
+  margin: 0;
+}
+
+.banner-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  min-height: 200px;
+  border: 1px solid #e5e7eb;
+}
+
+.banner-dots {
+  display: flex;
+  gap: 0.3rem;
+  margin-top: 0.65rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #9ca3af;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.home-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 2fr 1fr;
+  align-items: start;
+}
+
+.main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.new-post,
+.trending,
+.helper-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.new-post h2 {
+  margin: 0 0 0.4rem;
+}
+
+.new-post textarea {
+  width: 100%;
+  min-height: 90px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 0.7rem;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.new-post-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+
+.new-post-actions button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.upload-btn {
+  border: 1px dashed #cbd5e1;
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  color: #475569;
+  background: #f8fafc;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.upload-btn input {
+  display: none;
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.post-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.post-header h3 {
+  margin: 0;
+}
+
+.muted {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.post-text {
+  margin: 0.45rem 0;
+}
+
+.post-image img {
+  width: 100%;
+  border-radius: 10px;
+  max-height: 340px;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+}
+
+.post-actions {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+
+.post-actions button {
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.share-btn {
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.comment-box {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+}
+
+.comment-box input {
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  padding: 0.55rem 0.75rem;
+}
+
+.comment-box button {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.55rem 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.comments {
+  margin-top: 0.65rem;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 0.7rem;
+  border: 1px solid #e5e7eb;
+}
+
+.comments p {
+  margin: 0.3rem 0;
+}
+
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag {
+  background: #eef2ff;
+  color: #1d4ed8;
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.helper-card h4 {
+  margin: 0 0 0.2rem;
+}
+
+.helper-card p {
+  margin: 0;
+  color: #475569;
+}
+
+@media (max-width: 1024px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-banner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .post-actions {
+    flex-wrap: wrap;
+  }
+
+  .home-banner {
+    padding: 1rem;
+  }
+}
+
